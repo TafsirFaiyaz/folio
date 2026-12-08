@@ -1,0 +1,9 @@
+services:
+  folio:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - CHROME_PATH=/usr/bin/chromium
+    restart: unless-stopped
