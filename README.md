@@ -10,9 +10,26 @@
     <img src="https://img.shields.io/badge/react-19-2952cc" alt="React 19" />
     <img src="https://img.shields.io/badge/license-MIT-c84b31" alt="MIT license" />
   </p>
+  <p>
+    <a href="https://github.com/TafsirFaiyaz/folio/releases/latest/download/Folio-1.0.0-Portable.exe">
+      <img src="https://img.shields.io/badge/Download-Folio%20Portable%20(.exe)-2952cc?style=for-the-badge&logo=windows11&logoColor=white" alt="Download Folio Portable for Windows" />
+    </a>
+    <a href="https://github.com/TafsirFaiyaz/folio/releases/latest/download/Folio-1.0.0-Setup.exe">
+      <img src="https://img.shields.io/badge/Download-Folio%20Installer%20(.exe)-c84b31?style=for-the-badge&logo=windows11&logoColor=white" alt="Download Folio Installer for Windows" />
+    </a>
+  </p>
 </div>
 
-**Folio** unifies three focused local-first document utilities — [PDF Merger](https://github.com/TafsirFaiyaz/pdf-merger), [PDF Page Extractor](https://github.com/TafsirFaiyaz/pdf-page-extractor), and [Markdown Studio](https://github.com/TafsirFaiyaz/markdown-studio) — into a single cohesive desktop-grade web application powered by a shared **Workspace Shelf**.
+## Download for Windows
+
+No Node.js or Python installation needed — grab a ready-to-run 64-bit Windows `.exe` from the [latest release](https://github.com/TafsirFaiyaz/folio/releases/latest):
+
+- **[⬇ Folio-1.0.0-Portable.exe](https://github.com/TafsirFaiyaz/folio/releases/latest/download/Folio-1.0.0-Portable.exe)** — Single portable executable, double-click and run immediately.
+- **[⬇ Folio-1.0.0-Setup.exe](https://github.com/TafsirFaiyaz/folio/releases/latest/download/Folio-1.0.0-Setup.exe)** — Standard Windows installer with Start Menu and Desktop shortcuts.
+
+> *(Windows SmartScreen may warn on unsigned open-source builds: click **More info → Run anyway**.)*
+
+**Folio** unifies three focused local-first document utilities — [PDF Merger](https://github.com/TafsirFaiyaz/pdf-merger), [PDF Page Extractor](https://github.com/TafsirFaiyaz/pdf-page-extractor), and [Markdown Studio](https://github.com/TafsirFaiyaz/markdown-studio) — into a single cohesive desktop-grade application powered by a shared **Workspace Shelf**.
 
 No accounts, no cloud uploads, no telemetry. Every conversion, preview, page extraction, and merge runs strictly on your own machine.
 
@@ -185,6 +202,9 @@ folio/
 | `npm run dev` | Run Express API and Vite dev server together with hot reload |
 | `npm run typecheck` | Run strict TypeScript type-checking (`tsc --noEmit`) |
 | `npm run build` | Type-check and build optimized production client bundle to `dist/` |
+| `npm run desktop:dev` | Run Vite + Electron desktop window together in development |
+| `npm run desktop:build` | Build both Windows Portable and NSIS Setup `.exe` binaries to `release/` |
+| `npm run icons:generate` | Regenerate `build/icon.png` and `build/icon.ico` |
 | `npm start` | Serve built client and API from `http://localhost:3000` |
 | `npm test` | Run Vitest unit and Supertest API test suite |
 
