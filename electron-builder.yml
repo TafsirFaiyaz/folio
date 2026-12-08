@@ -1,0 +1,36 @@
+appId: com.tafsirfaiyaz.folio
+productName: Folio
+copyright: Copyright © 2026 Tafsir Ahmed Faiyaz
+directories:
+  output: release
+  buildResources: build
+asar: true
+files:
+  - dist/**/*
+  - server/**/*
+  - shared/**/*
+  - electron/**/*
+  - package.json
+  - '!**/.data/**'
+  - '!**/*.map'
+extraResources:
+  - from: build/icon.png
+    to: icon.png
+win:
+  icon: build/icon.ico
+  target:
+    - target: portable
+      arch:
+        - x64
+    - target: nsis
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Folio
+  artifactName: Folio-${version}-Setup.exe
+portable:
+  artifactName: Folio-${version}-Portable.exe
