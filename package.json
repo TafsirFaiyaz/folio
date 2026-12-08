@@ -1,0 +1,77 @@
+{
+  "name": "folio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first document studio unifying Markdown authoring, PDF page extraction, and PDF/Word/Markdown merging.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Tafsir Ahmed Faiyaz",
+  "homepage": "https://github.com/TafsirFaiyaz/folio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TafsirFaiyaz/folio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TafsirFaiyaz/folio/issues"
+  },
+  "keywords": [
+    "pdf",
+    "pdf-merger",
+    "pdf-extractor",
+    "markdown",
+    "markdown-studio",
+    "docx",
+    "document-studio",
+    "local-first",
+    "react",
+    "typescript",
+    "express"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c magenta,cyan \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "start": "node server/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "highlight.js": "^11.11.1",
+    "lucide-react": "^0.511.0",
+    "mammoth": "^1.9.0",
+    "markdown-it": "^14.1.0",
+    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-task-lists": "^2.1.1",
+    "multer": "^2.0.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "sanitize-html": "^2.17.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.2.5",
+    "@fontsource-variable/jetbrains-mono": "^5.2.5",
+    "@fontsource-variable/space-grotesk": "^5.2.5",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/supertest": "^6.0.3",
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.1.2",
+    "supertest": "^7.1.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}
