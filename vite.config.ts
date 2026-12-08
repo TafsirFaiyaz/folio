@@ -26,5 +26,14 @@ export default defineConfig({
     outDir: path.resolve(rootDir, 'dist'),
     emptyOutDir: true,
     sourcemap: false,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          'react-vendor': ['react', 'react-dom', 'lucide-react'],
+          'pdf-viewer': ['pdfjs-dist'],
+          'markdown-engine': ['markdown-it', 'markdown-it-footnote', 'markdown-it-task-lists', 'highlight.js'],
+        },
+      },
+    },
   },
 });
